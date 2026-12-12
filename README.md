@@ -1,2 +1,0 @@
-# sabor-mexicano
-para presentar

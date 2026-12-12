@@ -1,0 +1,281 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Descubre Sabor Mexicano, gastronomía tradicional mexicana en Morelia, Michoacán.">
+
+    <title>Sabor Mexicano | Tradición que se disfruta</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/estilos..css">
+
+    <script src="js/app.js" defer></script>
+</head>
+
+<body>
+
+    <!-- NAVEGACIÓN -->
+    <header class="header">
+        <a href="#inicio" class="logo">
+            <span class="logo-icon">🌮</span>
+            <span>Sabor <strong>Mexicano</strong></span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Abrir menú" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="nav" id="nav">
+            <a href="#inicio">Inicio</a>
+            <a href="#nosotros">Nosotros</a>
+            <a href="#menu">Menú</a>
+            <a href="#ubicacion">Ubicación</a>
+            <a href="#contacto" class="nav-button">Contáctanos</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- PORTADA -->
+        <section class="hero" id="inicio">
+
+            <div class="hero-content">
+                <span class="etiqueta">
+                    SABOR TRADICIONAL MEXICANO
+                </span>
+
+                <h1>
+                    El auténtico sabor
+                    <span>de México</span>
+                    en tu mesa.
+                </h1>
+
+                <p>
+                    Disfruta de la riqueza de nuestra gastronomía,
+                    con recetas tradicionales, ingredientes frescos
+                    y ese sabor que nos representa.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#menu" class="button button-primary">
+                        Explorar menú
+                    </a>
+
+                    <a href="#nosotros" class="button button-outline">
+                        Conócenos
+                    </a>
+                </div>
+
+                <div class="hero-location">
+                    <span>📍</span>
+                    Morelia, Michoacán
+                </div>
+            </div>
+
+        </section>
+
+        <!-- NOSOTROS -->
+        <section class="about section" id="nosotros">
+
+            <div class="about-image">
+                <img
+                    src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1000&q=85"
+                    alt="Ambiente de restaurante"
+                >
+
+                <div class="image-label">
+                    <strong>100%</strong>
+                    <span>Sabor mexicano</span>
+                </div>
+            </div>
+
+            <div class="about-content">
+                <span class="section-tag">NUESTRA ESENCIA</span>
+
+                <h2>
+                    Tradición que se
+                    disfruta en cada bocado.
+                </h2>
+
+                <p>
+                    En Sabor Mexicano celebramos nuestra cultura
+                    a través de la comida. Nos inspiramos en las
+                    recetas tradicionales de México para ofrecer
+                    una experiencia llena de sabor.
+                </p>
+
+                <p>
+                    Cada platillo representa nuestra pasión por
+                    la gastronomía y nuestras raíces mexicanas.
+                </p>
+
+                <a href="#menu" class="text-link">
+                    Descubre nuestros platillos →
+                </a>
+            </div>
+
+        </section>
+
+        <!-- MENÚ -->
+        <section class="menu-section section" id="menu">
+
+            <div class="section-heading">
+                <span class="section-tag">NUESTROS SABORES</span>
+
+                <h2>Un pedacito de México</h2>
+
+                <p>
+                    Conoce algunos de los sabores que tenemos
+                    preparados para ti.
+                </p>
+            </div>
+
+            <div class="menu-grid">
+
+                <article class="menu-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?auto=format&fit=crop&w=800&q=85"
+                        alt="Tacos mexicanos"
+                        loading="lazy"
+                    >
+
+                    <div class="menu-card-content">
+                        <span class="food-category">TRADICIONAL</span>
+                        <h3>Tacos mexicanos</h3>
+                        <p>Una deliciosa combinación de sabores mexicanos.</p>
+                        <div class="food-footer">
+                            <strong>$85 MXN</strong>
+                            <a href="#contacto">Consultar →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="menu-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1534352956036-cd81e27dd615?auto=format&fit=crop&w=800&q=85"
+                        alt="Enchiladas"
+                        loading="lazy"
+                    >
+
+                    <div class="menu-card-content">
+                        <span class="food-category">ESPECIALIDAD</span>
+                        <h3>Enchiladas</h3>
+                        <p>Tradición mexicana acompañada de una deliciosa salsa.</p>
+                        <div class="food-footer">
+                            <strong>$110 MXN</strong>
+                            <a href="#contacto">Consultar →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="menu-card">
+                    <img
+                        src="data:image/webp;base64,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"
+                        alt="Bebida refrescante"
+                        loading="lazy"
+                    >
+
+                    <div class="menu-card-content">
+                        <span class="food-category">BEBIDAS</span>
+                        <h3>Aguas frescas</h3>
+                        <p>Refrescantes bebidas para acompañar tu comida.</p>
+                        <div class="food-footer">
+                            <strong>$35 MXN</strong>
+                            <a href="#contacto">Consultar →</a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+
+            <div class="menu-action">
+                <a href="#contacto" class="button button-primary">
+                    Consultar menú completo
+                </a>
+            </div>
+
+        </section>
+
+        <!-- PEDIDOS -->
+        <section class="order-section" id="contacto">
+            <div>
+                <span class="section-tag">ESTAMOS PARA SERVIRTE</span>
+
+                <h2>¿Se te antojó algo?</h2>
+
+                <p>
+                    Ponte en contacto con nosotros y consulta
+                    las opciones para realizar tu pedido.
+                </p>
+
+                <a href="#" class="button whatsapp-button"
+                   id="whatsappButton" target="_blank"
+                   rel="noopener noreferrer">
+                    Pedir por WhatsApp
+                </a>
+            </div>
+        </section>
+
+        <!-- UBICACIÓN -->
+        <section class="location-section section" id="ubicacion">
+
+            <div class="section-heading">
+                <span class="section-tag">ENCUÉNTRANOS</span>
+                <h2>Estamos en Morelia</h2>
+                <p>Ven y disfruta de nuestra gastronomía.</p>
+            </div>
+
+            <div class="location-content">
+
+                <div class="location-info">
+                    <h3>Sabor Mexicano</h3>
+
+                    <p>📍 Morelia, Michoacán, México</p>
+
+                    <p>🕒 Horarios: próximamente</p>
+
+                    <p>📞 Contacto: próximamente</p>
+
+                    <small>
+                        Datos de demostración para el portafolio.
+                    </small>
+                </div>
+
+                <iframe
+                    class="map"
+                    title="Mapa de Morelia, Michoacán"
+                    src="https://www.google.com/maps?q=Morelia,Michoacan,Mexico&output=embed"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="footer">
+        <a href="#inicio" class="footer-logo">
+            🌮 Sabor Mexicano
+        </a>
+
+        <p>Tradición que se disfruta.</p>
+
+        <p class="copyright">
+            © <span id="year"></span> Sabor Mexicano.
+            Proyecto de portafolio.
+        </p>
+    </footer>
+
+</body>
+</html>
